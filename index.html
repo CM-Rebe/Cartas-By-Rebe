@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tus cartas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+
+    <!-- VISTA: INICIAR SESION -->
+    <section id="vistaLogin" class="sobre">
+      <div class="solapa"></div>
+      <div class="sello">♥</div>
+      <h1>Tus cartas</h1>
+      <p>Entrá con tu usuario y tu contraseña.</p>
+      <form id="formLogin">
+        <label for="usuario">Usuario</label>
+        <input id="usuario" type="text" autocomplete="username" required>
+        <label for="clave">Contraseña</label>
+        <input id="clave" type="password" autocomplete="current-password" required>
+        <button type="submit">Abrir mi sobre</button>
+        <p id="mensajeLogin" class="mensaje" role="alert"></p>
+      </form>
+    </section>
+
+    <!-- VISTA: CARTAS DEL USUARIO -->
+    <section id="vistaCartas" class="oculto">
+      <div class="barra">
+        <h1 id="saludo">Hola</h1>
+        <button id="btnSalir" class="secundario" type="button">Salir</button>
+      </div>
+
+      <!-- FILTROS (SOLO CON 2 CARTAS O MAS) -->
+      <div id="filtros" class="filtros oculto">
+        <label for="filtroAnio">Año
+          <select id="filtroAnio"></select>
+        </label>
+        <label for="filtroTipo">Tipo
+          <select id="filtroTipo"></select>
+        </label>
+      </div>
+
+      <ul id="listaCartas" class="lista"></ul>
+      <p id="mensajeVacio" class="mensaje oculto">Todavía no tenés cartas. Pronto llegará una.</p>
+      <p id="mensajeFiltro" class="mensaje oculto">No hay cartas con ese filtro.</p>
+
+      <!-- CARTA ABIERTA -->
+      <article id="cartaAbierta" class="carta oculto">
+        <h2 id="cartaTitulo"></h2>
+        <p id="cartaFecha" class="fecha"></p>
+        <div id="cartaTexto" class="texto"></div>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PAGINA -->
+  <footer class="pie">Con cariño: Rebe</footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
